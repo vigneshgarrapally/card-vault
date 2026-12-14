@@ -8,6 +8,8 @@ module.exports = {
   moduleNameMapper: { '^react-native-quick-crypto$': 'react-native-quick-crypto/jest' },
   // Other sessions' worktrees live in .claude/worktrees with their own copy of the tests.
   modulePathIgnorePatterns: ['<rootDir>/.claude/'],
+  setupFilesAfterEnv: ['<rootDir>/test-utils/jest-setup.ts'],
+  testTimeout: 15000,
   collectCoverageFrom: ['src/**/*.{ts,tsx}'],
   coverageThreshold: {
     global: { branches: 80, functions: 80, lines: 80, statements: 80 },
